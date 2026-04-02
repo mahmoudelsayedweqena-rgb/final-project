@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(technology.png);
+}
+
+.navbar-nav .nav-link {
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00d4ff;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+
+body.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+
+
+#toggle-dark {
+    transition: all 0.3s ease;
+}
+
+body.dark-mode #toggle-dark {
+    border-color: #f1f1f1;
+    color: #f1f1f1;
+}
+
+.hero {
+    height: 100vh;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 6%;
+}
+
+.hero h3 {
+    margin-top: 10px;
+}
+
+.hero p {
+    opacity: 0.8;
+}
+
+.btn-glow {
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: 2px solid #00d4ff;
+    color: white;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.btn-glow:hover {
+    background: #00d4ff;
+    box-shadow: 0 0 20px #00d4ff;
+}
+
+
+.skills h2 {
+    margin-left: -33%;
+    color: white;
+}
+
+.skills {
+    padding: 60px 0;
+    margin-left: 25%;
+    margin-top: -12%;
+}
+
+.skills img {
+    width: 70%;
+}
+
+.skill-card img {
+    border-radius: 10px;
+    transition: 0.3s;
+    margin-left: -240%;
+    margin-top: -40%;
+    padding-top: 30%;
+}
+
+.skill-card:hover img {
+    transform: scale(1.05);
+    box-shadow: inset 0 0 20px 2px #00d4ff;
+}
+
+
+
+.hero h1,
+p,
+h3 {
+    animation: glowMove 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowMove {
+    from {
+        text-shadow:
+            0 0 5px rgba(0, 212, 255, 0.6),
+            0 0 10px rgba(0, 212, 255, 0.5);
+    }
+
+    to {
+        text-shadow:
+            0 0 15px rgba(0, 212, 255, 0.8),
+            0 0 30px rgba(0, 212, 255, 0.6),
+            0 0 50px rgba(0, 212, 255, 0.4);
+    }
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .skill-card img {
+        margin-left: -30%;
+    }
+
+}
+
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .skill-card img {
+        margin-left: -35%;
+    }
+
+
+}

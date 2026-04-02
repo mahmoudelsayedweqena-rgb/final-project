@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MyPortfolio</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about/about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects/projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact/contact.html">Contact</a></li>
+        </ul>
+
+        <button id="toggle-dark" class="btn btn-outline-light">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <section class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1> Hi, I'm Mahmoud 👋</h1>
+      <h3>Mahmoud El-Sayed Kamal</h3>
+      <p>Frontend Developer</p>
+      <button class="btn btn-glow mt-3">View My Work</button>
+    </div>
+  </section>
+
+  <div class="sec1">
+
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5" style="color: white;">My Projects</h2>
+        <div class="row g-4">
+
+
+          <div class="col-12 col-md-8 col-lg-4 mx-auto">
+            <div class="card h-100 shadow-sm project-card">
+              <img src="39c846178036669.64e0f34a4c369.png" class="card-img-top" alt="Project 1">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="margin-top: 90px; text-align: center;">Project One</h5>
+                <p class="card-text" style="margin-top: 25px; text-align: center;">Short description of project one.
+                  HTML, CSS, JavaScript.</p>
+                <button class="btn btn-glow mt-3">View My Work</button></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-8 col-lg-4 mx-auto">
+            <div class="card h-100 shadow-sm project-card">
+              <img src="56e3166f-74bb-4865-a62f-31e8cd1f1b11-cover.png" class="card-img-top" alt="Project 2">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="margin-top: 90px; text-align: center;">Project Two</h5>
+                <p class="card-text" style="margin-top: 25px; text-align: center;">Short description of project two.
+                  Bootstrap, JavaScript.</p>
+                <button class="btn btn-glow mt-3">View My Work</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-8 col-lg-4 mx-auto">
+            <div class="card h-100 shadow-sm project-card">
+              <img src="CV-Portfolio-WordPress-Theme-Home-2-781x1024.jpg" class="card-img-top" alt="Project 3">
+              <div class="card-body text-center">
+                <h5 class="card-title" style="margin-top: 90px; text-align: center;">Project Three</h5>
+                <p class="card-text" style="margin-top: 25px; text-align: center;">Short description of project three.
+                  Responsive design.</p>
+                <button class="btn btn-glow mt-3">View My Work</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+        <script src="projects.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+          crossorigin="anonymous"></script>
+</body>
+
+</html>

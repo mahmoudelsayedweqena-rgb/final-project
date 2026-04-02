@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(technology.png);
+}
+
+.navbar-nav .nav-link {
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00d4ff;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+
+body.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+
+
+#toggle-dark {
+    transition: all 0.3s ease;
+}
+
+body.dark-mode #toggle-dark {
+    border-color: #f1f1f1;
+    color: #f1f1f1;
+}
+
+.hero {
+    height: 120vh;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 6%;
+}
+
+.hero h3 {
+    margin-top: 10px;
+}
+
+.hero p {
+    opacity: 0.8;
+}
+
+.btn-glow {
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: 2px solid #00d4ff;
+    color: turquoise;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.btn-glow:hover {
+    background: #00d4ff;
+    box-shadow: 0 0 20px #00d4ff;
+}
+
+.hero h1,
+p,
+h3 {
+    animation: glowMove 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes glowMove {
+    from {
+        text-shadow:
+            0 0 5px rgba(0, 212, 255, 0.6),
+            0 0 10px rgba(0, 212, 255, 0.5);
+    }
+
+    to {
+        text-shadow:
+            0 0 15px rgba(0, 212, 255, 0.8),
+            0 0 30px rgba(0, 212, 255, 0.6),
+            0 0 50px rgba(0, 212, 255, 0.4);
+    }
+}
+
+
+
+.project-card {
+    margin-top: 0%;
+}
+
+.project-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    background-position: center;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+#projects h2 {
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+
+.card-body p {
+    font-size: 0.9rem;
+}
+
+.sec1 {
+    margin-top: -20%;
+}

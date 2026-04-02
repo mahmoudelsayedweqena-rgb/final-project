@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(technology.png);
+    color: white;
+}
+
+.navbar-nav .nav-link {
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00d4ff;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+
+body.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+
+#toggle-dark {
+    transition: all 0.3s ease;
+}
+
+body.dark-mode #toggle-dark {
+    border-color: #f1f1f1;
+    color: #f1f1f1;
+}
+
+
+.contact {
+    padding: 80px 0;
+}
+
+.contact h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.contact-box {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+    transition: 0.3s;
+}
+
+.contact-box:hover {
+    box-shadow: 0 0 40px rgba(56, 189, 248, 0.6);
+}
+
+.form-control {
+    background: transparent;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.form-control:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8;
+    background: transparent;
+    color: white;
+}
+
+.btn-custom {
+    background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    box-shadow: 0 0 15px #38bdf8;
+    transition: 0.3s;
+    color: white;
+}
+
+.btn-custom:hover {
+    box-shadow: 0 0 30px #38bdf8;
+    transform: scale(1.05);
+}
+
+.success-msg {
+    display: none;
+    margin-top: 15px;
+}
+
+.contact-box i {
+    color: #38bdf8;
+    margin-right: 10px;
+}
